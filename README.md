@@ -1,2 +1,2 @@
 # Rudraksh-Gupta
-Hello. I am Rudraksh gupta
+Hii there, I am Rudraksh Gupta
