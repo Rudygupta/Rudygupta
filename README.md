@@ -7,6 +7,8 @@
   </a>
 </p>
 
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
+
 ## 📌 About Me
 - 🎓 Final-year engineering student specializing in Data Science. Currently exploring Artificial Intelligence and Machine Learning. I enjoy discovering new technologies, building meaningful projects, and understanding how things work behind the scenes.
 - 🤝 Open to collaborating on interesting projects and exchanging ideas.
@@ -101,6 +103,4 @@
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="Bottom Line" width="100%" />
 </div>
-
-
 
